@@ -111,7 +111,7 @@ Les données sont stockées dans des **fichiers indexés** :
 ---
 
 ## 👤 Auteur
-Projet personnel réalisé dans un objectif de **montée en compétences COBOL
-et environnement banque / assurance**, avec environ **2 ans d’expérience**
-professionnelle dans le domaine.
+ Traoré I, Développeur COBOL avec une prémière expérience bancaire, je réalise ce projet dans un objectif de **montée en compétences COBOL
+en environnement assurance**. 
+
 
