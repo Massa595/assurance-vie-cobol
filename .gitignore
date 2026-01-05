@@ -1,0 +1,51 @@
+# =========================
+# Fichiers générés COBOL
+# =========================
+
+# Fichiers indexés et données
+*.idx
+*.idx.*
+*.dat
+*.seq
+*.rel
+
+# Compteurs et fichiers runtime
+compteur*
+clients*
+vie-contrats*
+
+# =========================
+# Exécutables
+# =========================
+
+bin/
+*.exe
+*.out
+
+# =========================
+# Objets compilés
+# =========================
+
+*.o
+*.so
+
+# =========================
+# Fichiers temporaires / éditeurs
+# =========================
+
+*~
+*.swp
+*.swo
+*.bak
+
+# =========================
+# Dossiers runtime
+# =========================
+
+data/
+
+# =========================
+# Logs
+# =========================
+
+*.log
